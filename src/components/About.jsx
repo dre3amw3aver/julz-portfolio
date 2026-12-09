@@ -60,3 +60,15 @@ export default function About() {
               </button>
             ))}
           </div>
+
+          {/* Skills Stickers */}
+          <div className="flex flex-wrap gap-3 pt-2">
+            {filteredSkills.map(({ id, name, category }) => (
+              <div
+                key={id}
+                className="px-4 py-2.5 rounded-xl bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700 shadow-xs flex items-center gap-2.5"
+              >
+                <span className="w-2 h-2 rounded-full bg-rose-400" />
+                <span className="text-sm font-medium text-stone-800 dark:text-stone-100">
+                  {name}
+                </span>
