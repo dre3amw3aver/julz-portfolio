@@ -10,3 +10,15 @@ export const skillsData = [
   { id: 9, name: "OutSystems", category: "Low-Code" },
   { id: 10, name: "UI/UX & Canva Prototyping", category: "Design" },
 ];
+
+export const projectsData = [
+  {
+    id: "wespend",
+    title: "WeSpend",
+    category: "Low-Code / Enterprise",
+    shortDesc:
+      "An expense reimbursement system streamlining receipt uploads, manager approvals, and audit-ready finance tracking.",
+    howItWasDone:
+      "Built in OutSystems using role-based workflows for employees, managers, and finance teams. Designed relational entities for expense claims, receipt attachments, and multi-stage approval status tracking.",
+    tech: ["OutSystems", "Relational DB", "Workflow Logic"],
+    type: "carousel",
