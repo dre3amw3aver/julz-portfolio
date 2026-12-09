@@ -60,3 +60,23 @@ export default function GithubRepos() {
           {error}
         </div>
       )}
+
+      {!loading && !error && (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {repos.map(({ id, name, description, html_url, language, stargazers_count }) => (
+            <a
+              key={id}
+              href={html_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-5 rounded-xl bg-white dark:bg-stone-900 border border-stone-300/80 dark:border-stone-800 hover:border-stone-600 dark:hover:border-stone-500 transition flex flex-col justify-between gap-4 shadow-xs"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2 mb-2">
+                  <h3 className="font-semibold text-stone-900 dark:text-stone-100 truncate">
+                    {name}
+                  </h3>
+                  <span className="text-xs text-stone-500 dark:text-stone-400">
+                    ★ {stargazers_count}
+                  </span>
+                </div>
