@@ -34,3 +34,23 @@ export default function Navbar({ darkMode, setDarkMode }) {
             </li>
           ))}
         </ul>
+
+        {/* Right Controls: Theme Toggle + Mobile Hamburger */}
+        <div className="flex items-center gap-2">
+          <button
+            onClick={() => setDarkMode(!darkMode)}
+            aria-label="Toggle Dark Mode"
+            className="px-3.5 py-1.5 rounded-full border border-stone-500/60 dark:border-stone-600 text-xs font-medium text-stone-800 dark:text-stone-200 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition cursor-pointer"
+          >
+            {darkMode ? "☀ Light" : "☾ Dark"}
+          </button>
+
+          <button
+            onClick={() => setMenuOpen(!menuOpen)}
+            aria-label="Toggle Menu"
+            className="md:hidden px-3 py-1.5 rounded-full border border-stone-500/60 dark:border-stone-600 text-sm text-stone-800 dark:text-stone-200"
+          >
+            {menuOpen ? "✕" : "☰"}
+          </button>
+        </div>
+      </nav>
