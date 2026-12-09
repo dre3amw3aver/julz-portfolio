@@ -96,3 +96,25 @@ export default function Contact() {
               <label className="block text-xs text-stone-600 dark:text-stone-400 mb-1">
                 Email Address
               </label>
+              <input
+                type="email"
+                value={formData.email}
+                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                placeholder="jane@example.com"
+                className="w-full px-4 py-2.5 rounded-xl bg-white dark:bg-stone-800 border border-stone-300 dark:border-stone-700 text-sm text-stone-900 dark:text-stone-100 focus:outline-none focus:border-stone-700"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label className="block text-xs text-stone-600 dark:text-stone-400 mb-1">
+              Message
+            </label>
+            <textarea
+              rows="4"
+              value={formData.message}
+              onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+              placeholder="Write your note here..."
+              className="w-full px-4 py-2.5 rounded-xl bg-white dark:bg-stone-800 border border-stone-300 dark:border-stone-700 text-sm text-stone-900 dark:text-stone-100 focus:outline-none focus:border-stone-700"
+            />
+          </div>
