@@ -154,3 +154,30 @@ export default function Projects() {
             </div>
           </div>
         ) : (
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            {/* Left Column: Clickable Card/Image opening the Web Project */}
+            <div className="lg:col-span-6">
+              <a
+                href={selectedProject.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block relative bg-[#faf7f2] dark:bg-stone-800 p-4 pb-6 rounded-xl border border-stone-300 dark:border-stone-700 shadow-md hover:shadow-lg transition"
+              >
+                <div className="overflow-hidden rounded-lg aspect-[16/10] bg-stone-200 dark:bg-stone-700">
+                  <img
+                    src={selectedProject.coverImage}
+                    alt={`Open ${selectedProject.title}`}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+                <div className="mt-4 flex items-center justify-between">
+                  <span className="font-serif-editorial text-xl font-semibold text-stone-900 dark:text-stone-100">
+                    {selectedProject.title}
+                  </span>
+                  <span className="px-3.5 py-1 rounded-full text-xs font-medium bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900 group-hover:bg-rose-600 dark:group-hover:bg-rose-300 transition">
+                    Visit Live Site ↗
+                  </span>
+                </div>
+              </a>
+            </div>  
