@@ -1,24 +1,72 @@
 import { useState, useEffect } from "react";
 
+const CACHE_KEY = "github_repos_dre3amw3aver";
+const CACHE_TTL = 1000 * 60 * 15; // 15 minutes
+
 export default function GithubRepos() {
   const [repos, setRepos] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [usingCache, setUsingCache] = useState(false);
 
   useEffect(() => {
     const fetchRepos = async () => {
       try {
         setLoading(true);
         setError(null);
+
+        // 1. Check for fresh cached data first to avoid GitHub's 60 req/hr unauthenticated limit
+        const cachedRaw = localStorage.getItem(CACHE_KEY);
+        if (cachedRaw) {
+          const { timestamp, data } = JSON.parse(cachedRaw);
+          if (Date.now() - timestamp < CACHE_TTL && Array.isArray(data)) {
+            setRepos(data);
+            setUsingCache(true);
+            setLoading(false);
+            return;
+          }
+        }
+
+        // 2. Fetch live data from GitHub REST API
         const response = await fetch(
-          "https://api.github.com/users/dre3amw3aver/repos?sort=updated&per_page=6"
+          "https://api.github.com/users/dre3amw3aver/repos?sort=updated&per_page=6",
+          {
+            headers: {
+              Accept: "application/vnd.github+json",
+            },
+          }
         );
+
         if (!response.ok) {
+          if (response.status === 403) {
+            throw new Error(
+              "GitHub API rate limit reached (60 requests/hour for public networks). Try again shortly or view directly on GitHub."
+            );
+          }
           throw new Error(`GitHub API error: ${response.status}`);
         }
+
         const data = await response.json();
         setRepos(data);
+        setUsingCache(false);
+
+        // Save to localStorage for future reloads
+        localStorage.setItem(
+          CACHE_KEY,
+          JSON.stringify({ timestamp: Date.now(), data })
+        );
       } catch (err) {
+        // 3. Fallback to stale cache if rate-limited (403)
+        const cachedRaw = localStorage.getItem(CACHE_KEY);
+        if (cachedRaw) {
+          const { data } = JSON.parse(cachedRaw);
+          if (Array.isArray(data) && data.length > 0) {
+            setRepos(data);
+            setUsingCache(true);
+            setLoading(false);
+            return;
+          }
+        }
         setError(err.message || "Unable to load GitHub repositories.");
       } finally {
         setLoading(false);
@@ -33,7 +81,7 @@ export default function GithubRepos() {
       <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
         <div>
           <span className="text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400">
-            Live API Feed
+            Live API Feed {usingCache ? "• Cached" : ""}
           </span>
           <h2 className="font-serif-editorial text-3xl sm:text-4xl font-semibold text-stone-900 dark:text-stone-100">
             Recent GitHub Repositories
@@ -43,7 +91,7 @@ export default function GithubRepos() {
           href="https://github.com/dre3amw3aver"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-sm underline underline-offset-4 text-stone-700 dark:text-stone-300 hover:text-stone-950"
+          className="text-sm underline underline-offset-4 text-stone-700 dark:text-stone-300 hover:text-stone-950 dark:hover:text-white"
         >
           View @dre3amw3aver on GitHub ↗
         </a>
@@ -56,8 +104,16 @@ export default function GithubRepos() {
       )}
 
       {error && (
-        <div className="p-6 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-300 dark:border-rose-800 text-rose-700 dark:text-rose-300 text-sm">
-          {error}
+        <div className="p-6 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-300 dark:border-rose-800 text-rose-700 dark:text-rose-300 text-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <span>{error}</span>
+          <a
+            href="https://github.com/dre3amw3aver?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-4 py-1.5 rounded-full bg-rose-700 text-white text-xs font-medium shrink-0 hover:bg-rose-800 transition"
+          >
+            Open GitHub Profile ↗
+          </a>
         </div>
       )}
 
