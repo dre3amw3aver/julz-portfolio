@@ -48,3 +48,15 @@ export default function GithubRepos() {
           View @dre3amw3aver on GitHub ↗
         </a>
       </div>
+
+      {loading && (
+        <div className="p-8 text-center rounded-2xl border border-dashed border-stone-400 dark:border-stone-700 text-stone-600 dark:text-stone-400">
+          Fetching live repositories from GitHub...
+        </div>
+      )}
+
+      {error && (
+        <div className="p-6 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-300 dark:border-rose-800 text-rose-700 dark:text-rose-300 text-sm">
+          {error}
+        </div>
+      )}
