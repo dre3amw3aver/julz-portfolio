@@ -49,7 +49,7 @@ export const projectsData = [
     tech: ["React", "Vite", "Tailwind CSS", "UI/UX"],
     type: "link",
     liveUrl: "https://dre3amw3aver.github.io/webprog-userdes/",
-    coverImage: "https://placehold.co/600x400/f3e8ee/3d352e?text=Curator+(React+%2B+Tailwind)",
+    coverImage: "https://i.pinimg.com/736x/bf/e3/ef/bfe3effbb748e23b910e8fccae606c42.jpg",
   },
   {
     id: "curator-bootstrap",
@@ -62,7 +62,7 @@ export const projectsData = [
     tech: ["HTML5", "Bootstrap 5", "CSS3", "USERDES"],
     type: "link",
     liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/Curator/landpage.html",
-    coverImage: "https://placehold.co/600x400/e8dff5/3d352e?text=Curator+(Bootstrap)",
+    coverImage: "https://i.pinimg.com/736x/92/be/0b/92be0bc2df58ff48677f3c33be7e810b.jpg",
   },
   {
     id: "expense-tracker",
@@ -75,7 +75,7 @@ export const projectsData = [
     tech: ["HTML5", "Vanilla JS (ES6+)", "DOM Manipulation"],
     type: "link",
     liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/ExpenseTracker/index.html",
-    coverImage: "https://placehold.co/600x400/fce1e4/3d352e?text=Mini+Expense+Tracker",
+    coverImage: "https://i.pinimg.com/736x/02/f6/66/02f666ed7ca46ae826c65a1fda55d8aa.jpg",
   },
   {
     id: "blog-site",
@@ -88,7 +88,7 @@ export const projectsData = [
     tech: ["HTML5", "CSS3", "Editorial Layout"],
     type: "link",
     liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/Blog/landpage.html",
-    coverImage: "https://placehold.co/600x400/fcf4dd/3d352e?text=Curator+Blog+Site",
+    coverImage: "https://i.pinimg.com/736x/b0/99/42/b0994214357a3a4b405094c6b55185bc.jpg",
   },
   {
     id: "profile-page",
@@ -101,6 +101,6 @@ export const projectsData = [
     tech: ["HTML5", "CSS3", "JavaScript"],
     type: "link",
     liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/Activity2CSS/act2.html",
-    coverImage: "https://placehold.co/600x400/ddedea/3d352e?text=Profile+Page",
+    coverImage: "https://i.pinimg.com/736x/94/de/01/94de01649179af01eb36fceec4057661.jpg",
   },
 ];
