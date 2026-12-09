@@ -32,3 +32,48 @@ export default function Contact() {
           <p className="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
             Have a project in mind, a collaboration idea, or just want to talk about UI/UX and frontend development? Send a note or reach out directly.
           </p>
+
+          <ul className="space-y-3 text-sm text-stone-800 dark:text-stone-200 pt-2">
+            <li>
+              <span className="text-stone-500 dark:text-stone-400 block text-xs">Email</span>
+              <a
+                href="mailto:juliannebandolon.777@gmail.com"
+                className="underline underline-offset-4 hover:text-rose-600"
+              >
+                juliannebandolon.777@gmail.com
+              </a>
+            </li>
+            <li>
+              <span className="text-stone-500 dark:text-stone-400 block text-xs">Phone</span>
+              <a href="tel:09690248704" className="hover:underline">
+                09690248704
+              </a>
+            </li>
+            <li className="pt-2 flex flex-wrap gap-2">
+              <a
+                href="https://www.linkedin.com/in/julianne-bandolon-175379382"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-1.5 rounded-full border border-stone-500/70 dark:border-stone-600 text-xs hover:bg-white dark:hover:bg-stone-800 transition"
+              >
+                LinkedIn ↗
+              </a>
+              <a
+                href="https://github.com/dre3amw3aver"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-1.5 rounded-full border border-stone-500/70 dark:border-stone-600 text-xs hover:bg-white dark:hover:bg-stone-800 transition"
+              >
+                GitHub (@dre3amw3aver) ↗
+              </a>
+              <a
+                href="https://www.facebook.com/share/1QH5pFN6ZB/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-1.5 rounded-full border border-stone-500/70 dark:border-stone-600 text-xs hover:bg-white dark:hover:bg-stone-800 transition"
+              >
+                Facebook ↗
+              </a>
+            </li>
+          </ul>
+        </div>
