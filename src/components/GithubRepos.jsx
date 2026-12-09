@@ -27,3 +27,24 @@ export default function GithubRepos() {
 
     fetchRepos();
   }, []);
+
+  return (
+    <section id="github" className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+        <div>
+          <span className="text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400">
+            Live API Feed
+          </span>
+          <h2 className="font-serif-editorial text-3xl sm:text-4xl font-semibold text-stone-900 dark:text-stone-100">
+            Recent GitHub Repositories
+          </h2>
+        </div>
+        <a
+          href="https://github.com/dre3amw3aver"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sm underline underline-offset-4 text-stone-700 dark:text-stone-300 hover:text-stone-950"
+        >
+          View @dre3amw3aver on GitHub ↗
+        </a>
+      </div>
