@@ -77,3 +77,16 @@ export const projectsData = [
     liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/ExpenseTracker/index.html",
     coverImage: "https://placehold.co/600x400/fce1e4/3d352e?text=Mini+Expense+Tracker",
   },
+  {
+    id: "blog-site",
+    title: "Curator Editorial Blog",
+    category: "Web Design",
+    shortDesc:
+      "An editorial blog dedicated to Curator, celebrating creatives across IT, History, Art, Photography, and Baking.",
+    howItWasDone:
+      "Crafted with semantic HTML5 and custom CSS3 layouts, focusing on visual hierarchy, readable editorial spacing, and cohesive warm aesthetics.",
+    tech: ["HTML5", "CSS3", "Editorial Layout"],
+    type: "link",
+    liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/Blog/landpage.html",
+    coverImage: "https://placehold.co/600x400/fcf4dd/3d352e?text=Curator+Blog+Site",
+  },
