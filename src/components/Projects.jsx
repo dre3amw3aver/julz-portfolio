@@ -14,3 +14,10 @@ export default function Projects() {
     if (!selectedProject.slides) return;
     setSlideIndex((prev) => (prev + 1) % selectedProject.slides.length);
   };
+
+  const prevSlide = () => {
+    if (!selectedProject.slides) return;
+    setSlideIndex((prev) =>
+      prev === 0 ? selectedProject.slides.length - 1 : prev - 1
+    );
+  };
