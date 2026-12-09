@@ -22,3 +22,18 @@ export default function App() {
       localStorage.setItem("portfolio-theme", "light");
     }
   }, [darkMode]);
+
+  return (
+    <div className="min-h-screen bg-[#faf7f2] dark:bg-[#191716] text-stone-900 dark:text-stone-100 paper-texture transition-colors duration-300">
+      <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
+      <main>
+        <Hero />
+        <About />
+        <Projects />
+        <GithubRepos />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
+  );
+}
