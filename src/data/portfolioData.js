@@ -64,3 +64,16 @@ export const projectsData = [
     liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/Curator/landpage.html",
     coverImage: "https://placehold.co/600x400/e8dff5/3d352e?text=Curator+(Bootstrap)",
   },
+  {
+    id: "expense-tracker",
+    title: "Mini Expense Tracker",
+    category: "JavaScript",
+    shortDesc:
+      "A lightweight daily expense tracker featuring live category filtering, input validation, and real-time total calculation.",
+    howItWasDone:
+      "Built as a 2-file Vanilla JavaScript app using ES6+ tools: spread operator for immutable state updates, object destructuring, .filter(), .map(), and .reduce() for dynamic totals.",
+    tech: ["HTML5", "Vanilla JS (ES6+)", "DOM Manipulation"],
+    type: "link",
+    liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/ExpenseTracker/index.html",
+    coverImage: "https://placehold.co/600x400/fce1e4/3d352e?text=Mini+Expense+Tracker",
+  },
