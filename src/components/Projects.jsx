@@ -203,3 +203,21 @@ export default function Projects() {
                   {selectedProject.howItWasDone}
                 </p>
               </div>
+
+              <div className="flex flex-wrap gap-2 pt-1">
+                {selectedProject.tech.map((tag) => (
+                  <span
+                    key={tag}
+                    className="px-3 py-1 rounded-full text-xs bg-[#efe3c8]/70 dark:bg-stone-800 text-stone-800 dark:text-stone-200 border border-stone-300/70 dark:border-stone-700"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
