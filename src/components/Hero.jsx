@@ -3,4 +3,25 @@ export default function Hero() {
     <section
       id="home"
       className="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-20 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center"
-    ></section>
+    >
+        {/* Left Scrapbook Collage Visual */}
+      <div className="lg:col-span-5 relative flex justify-center items-center min-h-[320px]">
+        {/* Manila Folder Backing */}
+        <div className="w-72 h-64 sm:w-80 sm:h-72 bg-[#efe3c8] dark:bg-[#2b2620] rounded-xl shadow-md -rotate-6 border border-stone-300/80 dark:border-stone-700 relative p-4">
+          <div className="w-24 h-5 bg-[#efe3c8] dark:bg-[#2b2620] border-t border-x border-stone-300/80 dark:border-stone-700 rounded-t-md -top-5 left-4 absolute" />
+          <span className="text-[11px] uppercase tracking-widest text-stone-500 dark:text-stone-400">
+            Archive // 2026
+          </span>
+        </div>
+
+        {/* Polaroid Card 1 */}
+        <div className="absolute -top-2 left-4 sm:left-8 bg-white dark:bg-stone-800 p-2.5 pb-6 shadow-lg border border-stone-200 dark:border-stone-700 rotate-[-10deg] w-44">
+          {/* Washi Tape */}
+          <div className="w-14 h-4 bg-rose-200/80 dark:bg-rose-900/60 -top-2 left-1/2 -translate-x-1/2 absolute rotate-2" />
+          <div className="h-28 bg-gradient-to-br from-rose-100 via-amber-50 to-stone-200 dark:from-stone-700 dark:to-stone-600 flex items-center justify-center text-xs text-stone-600 dark:text-stone-200 font-medium">
+            UI/UX & Frontend
+          </div>
+          <p className="font-serif-editorial italic text-sm text-stone-700 dark:text-stone-300 mt-2 text-center">
+            Curated Interfaces
+          </p>
+        </div>
