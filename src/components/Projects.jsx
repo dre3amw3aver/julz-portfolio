@@ -131,3 +131,26 @@ export default function Projects() {
                 ))}
               </div>
             </div>
+
+            {/* Bottom-Center Description */}
+            <div className="max-w-2xl space-y-3 pt-2">
+              <p className="text-stone-700 dark:text-stone-300 text-sm sm:text-base leading-relaxed">
+                {selectedProject.shortDesc}
+              </p>
+              <p className="text-stone-600 dark:text-stone-400 text-sm leading-relaxed">
+                <strong className="text-stone-800 dark:text-stone-200">How it was built:</strong>{" "}
+                {selectedProject.howItWasDone}
+              </p>
+              <div className="flex flex-wrap justify-center gap-2 pt-2">
+                {selectedProject.tech.map((tag) => (
+                  <span
+                    key={tag}
+                    className="px-3 py-1 rounded-full text-xs bg-[#efe3c8]/70 dark:bg-stone-800 text-stone-800 dark:text-stone-200 border border-stone-300/70 dark:border-stone-700"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        ) : (
