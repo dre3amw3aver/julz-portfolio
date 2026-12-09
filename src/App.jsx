@@ -6,3 +6,19 @@ import Projects from "./components/Projects";
 import GithubRepos from "./components/GithubRepos";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+
+export default function App() {
+  const [darkMode, setDarkMode] = useState(() => {
+    return localStorage.getItem("portfolio-theme") === "dark";
+  });
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (darkMode) {
+      root.classList.add("dark");
+      localStorage.setItem("portfolio-theme", "dark");
+    } else {
+      root.classList.remove("dark");
+      localStorage.setItem("portfolio-theme", "light");
+    }
+  }, [darkMode]);
