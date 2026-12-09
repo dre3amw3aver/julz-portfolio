@@ -85,3 +85,11 @@ export default function Projects() {
             <h3 className="font-serif-editorial text-3xl sm:text-4xl font-semibold text-stone-900 dark:text-stone-100">
               {selectedProject.title}
             </h3>
+
+            {/* Carousel Frame */}
+            <div className="relative w-full overflow-hidden rounded-xl border border-stone-300 dark:border-stone-700 bg-stone-100 dark:bg-stone-800 shadow-md">
+              <img
+                src={selectedProject.slides[slideIndex].image}
+                alt={selectedProject.slides[slideIndex].caption}
+                className="w-full max-h-[460px] object-cover"
+              />
