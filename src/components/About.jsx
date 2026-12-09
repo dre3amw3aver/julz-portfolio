@@ -32,3 +32,14 @@ export default function About() {
             Whether I’m crafting mobile interfaces in Flutter or engineering component-based React applications, I treat every project like a curated scrapbook: intentional, expressive, and built for people.
           </p>
         </div>
+
+        {/* Interactive Tech Stack */}
+        <div className="lg:col-span-6 space-y-5">
+          <div>
+            <h3 className="font-serif-editorial text-3xl font-semibold text-stone-900 dark:text-stone-100">
+              Tools & Tech Stack
+            </h3>
+            <p className="text-sm text-stone-600 dark:text-stone-400 mt-1">
+              Filter by discipline to explore my core technologies.
+            </p>
+          </div>
