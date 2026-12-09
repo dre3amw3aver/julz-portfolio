@@ -10,4 +10,7 @@ export default function Projects() {
     setSlideIndex(0);
   };
 
-  
+  const nextSlide = () => {
+    if (!selectedProject.slides) return;
+    setSlideIndex((prev) => (prev + 1) % selectedProject.slides.length);
+  };
