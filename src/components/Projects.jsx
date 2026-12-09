@@ -180,4 +180,26 @@ export default function Projects() {
                   </span>
                 </div>
               </a>
-            </div>  
+            </div>
+
+            <div className="lg:col-span-6 space-y-4">
+              <span className="inline-block px-3 py-1 rounded-full text-xs border border-stone-400/70 dark:border-stone-700 text-stone-700 dark:text-stone-300">
+                {selectedProject.category}
+              </span>
+
+              <h3 className="font-serif-editorial text-3xl sm:text-4xl font-semibold text-stone-900 dark:text-stone-100">
+                {selectedProject.title}
+              </h3>
+
+              <p className="text-stone-700 dark:text-stone-300 text-sm sm:text-base leading-relaxed">
+                {selectedProject.shortDesc}
+              </p>
+
+              <div className="p-4 rounded-xl bg-[#faf7f2] dark:bg-stone-800/70 border border-stone-200 dark:border-stone-700 space-y-1.5">
+                <h4 className="text-xs uppercase tracking-wider font-semibold text-stone-500 dark:text-stone-400">
+                  How It Was Done
+                </h4>
+                <p className="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
+                  {selectedProject.howItWasDone}
+                </p>
+              </div>
