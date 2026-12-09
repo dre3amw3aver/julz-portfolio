@@ -22,3 +22,19 @@ export const projectsData = [
       "Built in OutSystems using role-based workflows for employees, managers, and finance teams. Designed relational entities for expense claims, receipt attachments, and multi-stage approval status tracking.",
     tech: ["OutSystems", "Relational DB", "Workflow Logic"],
     type: "carousel",
+    slides: [
+      {
+        image: "https://placehold.co/900x500/f5ebe0/3d352e?text=WeSpend+Employee+Dashboard",
+        caption: "Employee Dashboard — Submit expenses and upload digital receipts.",
+      },
+      {
+        image: "https://placehold.co/900x500/e3d5ca/3d352e?text=WeSpend+Manager+Approval+Queue",
+        caption: "Manager Review — Validate claims with full compliance visibility.",
+      },
+      {
+        image: "https://placehold.co/900x500/d5bdaf/3d352e?text=WeSpend+Finance+Audit+Log",
+        caption: "Finance & Audit Trail — Transparent reimbursement status and records.",
+      },
+    ],
+    coverImage: "https://placehold.co/600x400/f5ebe0/3d352e?text=WeSpend+(OutSystems)",
+  },
