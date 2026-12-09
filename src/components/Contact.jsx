@@ -77,3 +77,22 @@ export default function Contact() {
             </li>
           </ul>
         </div>
+
+        <form onSubmit={handleSubmit} className="lg:col-span-7 space-y-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label className="block text-xs text-stone-600 dark:text-stone-400 mb-1">
+                Your Name
+              </label>
+              <input
+                type="text"
+                value={formData.name}
+                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                placeholder="Jane Doe"
+                className="w-full px-4 py-2.5 rounded-xl bg-white dark:bg-stone-800 border border-stone-300 dark:border-stone-700 text-sm text-stone-900 dark:text-stone-100 focus:outline-none focus:border-stone-700"
+              />
+            </div>
+            <div>
+              <label className="block text-xs text-stone-600 dark:text-stone-400 mb-1">
+                Email Address
+              </label>
