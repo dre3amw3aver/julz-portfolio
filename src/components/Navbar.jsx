@@ -21,3 +21,16 @@ export default function Navbar({ darkMode, setDarkMode }) {
         >
           julianne<span className="text-rose-500">.</span>
         </a>
+
+        <ul className="hidden md:flex items-center gap-3">
+          {navLinks.map(({ label, href }) => (
+            <li key={label}>
+              <a
+                href={href}
+                className="px-5 py-1.5 rounded-full border border-stone-500/60 dark:border-stone-600 text-sm text-stone-800 dark:text-stone-200 hover:bg-[#c8d8e4] hover:border-[#9eb7c9] hover:text-stone-900 dark:hover:bg-stone-700 dark:hover:text-white transition-all duration-200"
+              >
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
