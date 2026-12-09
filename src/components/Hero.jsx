@@ -25,3 +25,19 @@ export default function Hero() {
             Curated Interfaces
           </p>
         </div>
+
+        {/* Postcard / Stamp Card 2 */}
+        <div className="absolute bottom-0 right-4 sm:right-6 bg-[#f7efe1] dark:bg-stone-800 p-4 shadow-lg border border-stone-300 dark:border-stone-700 rotate-6 w-52">
+          <div className="flex justify-between items-start mb-2">
+            <span className="text-[10px] tracking-widest uppercase text-stone-500 dark:text-stone-400">
+              Manila, PH
+            </span>
+            <span className="px-1.5 py-0.5 text-[10px] border border-dashed border-rose-400 text-rose-600 dark:text-rose-300">
+              BSIT
+            </span>
+          </div>
+          <p className="font-serif-editorial text-lg leading-snug text-stone-800 dark:text-stone-100">
+            “Design is intelligence made visible.”
+          </p>
+        </div>
+      </div>
