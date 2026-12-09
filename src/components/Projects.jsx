@@ -72,3 +72,16 @@ export default function Projects() {
           );
         })}
       </div>
+
+      {/* Interactive Showcase Viewer */}
+      <div className="bg-white/95 dark:bg-stone-900/95 border border-stone-300 dark:border-stone-800 rounded-2xl p-6 sm:p-10 shadow-sm">
+        {selectedProject.type === "carousel" ? (
+          /* WESPEED: Large Centered Carousel + Bottom-Center Description */
+          <div className="max-w-4xl mx-auto flex flex-col items-center text-center space-y-6">
+            <span className="px-3.5 py-1 rounded-full text-xs border border-stone-400/70 dark:border-stone-700 text-stone-700 dark:text-stone-300">
+              Enterprise App Showcase • {selectedProject.category}
+            </span>
+
+            <h3 className="font-serif-editorial text-3xl sm:text-4xl font-semibold text-stone-900 dark:text-stone-100">
+              {selectedProject.title}
+            </h3>
