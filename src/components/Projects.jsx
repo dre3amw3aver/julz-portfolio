@@ -110,3 +110,24 @@ export default function Projects() {
                 ›
               </button>
             </div>
+
+            {/* Slide Caption & Dots */}
+            <div className="space-y-3">
+              <p className="text-xs font-medium text-stone-500 dark:text-stone-400">
+                {selectedProject.slides[slideIndex].caption}
+              </p>
+              <div className="flex justify-center gap-2">
+                {selectedProject.slides.map((_, idx) => (
+                  <button
+                    key={idx}
+                    onClick={() => setSlideIndex(idx)}
+                    aria-label={`Go to slide ${idx + 1}`}
+                    className={`h-2 rounded-full transition-all cursor-pointer ${
+                      slideIndex === idx
+                        ? "w-6 bg-stone-900 dark:bg-rose-400"
+                        : "w-2 bg-stone-300 dark:bg-stone-700"
+                    }`}
+                  />
+                ))}
+              </div>
+            </div>
