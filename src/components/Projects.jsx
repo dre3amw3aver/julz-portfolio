@@ -93,3 +93,20 @@ export default function Projects() {
                 alt={selectedProject.slides[slideIndex].caption}
                 className="w-full max-h-[460px] object-cover"
               />
+
+              {/* Prev / Next Controls */}
+              <button
+                onClick={prevSlide}
+                aria-label="Previous Slide"
+                className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 dark:bg-stone-900/90 border border-stone-300 dark:border-stone-700 text-stone-900 dark:text-white flex items-center justify-center shadow hover:scale-105 transition cursor-pointer"
+              >
+                ‹
+              </button>
+              <button
+                onClick={nextSlide}
+                aria-label="Next Slide"
+                className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 dark:bg-stone-900/90 border border-stone-300 dark:border-stone-700 text-stone-900 dark:text-white flex items-center justify-center shadow hover:scale-105 transition cursor-pointer"
+              >
+                ›
+              </button>
+            </div>
