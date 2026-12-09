@@ -10,3 +10,17 @@ export default function About() {
     if (selectedCategory === "All") return skillsData;
     return skillsData.filter((skill) => skill.category === selectedCategory);
   }, [selectedCategory]);
+
+  return (
+    <section id="about" className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        {/* Bio Card (Scrapbook Note) */}
+        <div className="lg:col-span-6 bg-white/90 dark:bg-stone-900/90 p-7 sm:p-9 rounded-2xl border border-stone-300/80 dark:border-stone-800 shadow-sm relative">
+          {/* Decorative Paperclip Badge */}
+          <span className="absolute -top-3 right-6 px-3 py-0.5 text-xs rounded-full bg-[#efe3c8] dark:bg-stone-800 border border-stone-300 dark:border-stone-700 text-stone-700 dark:text-stone-300">
+            about me
+          </span>
+
+          <h2 className="font-serif-editorial text-4xl font-semibold text-stone-900 dark:text-stone-100 mb-4">
+            A developer with a designer’s eye.
+          </h2>
