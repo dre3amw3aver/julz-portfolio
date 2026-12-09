@@ -41,3 +41,17 @@ export default function Hero() {
           </p>
         </div>
       </div>
+
+      {/* Right Editorial Intro */}
+      <div className="lg:col-span-7 space-y-5 text-left">
+        <span className="inline-block px-3.5 py-1 rounded-full text-xs tracking-wide border border-stone-400/70 dark:border-stone-600 text-stone-700 dark:text-stone-300 bg-white/60 dark:bg-stone-800/60">
+          Frontend Developer & UI/UX Designer • BS Information Technology
+        </span>
+
+        <h1 className="font-serif-editorial text-5xl sm:text-6xl md:text-7xl font-semibold tracking-tight text-stone-900 dark:text-stone-50 leading-[1.05]">
+          Julianne A. Bandolon
+        </h1>
+
+        <p className="text-lg sm:text-xl text-stone-700 dark:text-stone-300 font-normal max-w-2xl leading-relaxed">
+          Crafting tactile digital experiences where clean code meets curated design.
+        </p>
