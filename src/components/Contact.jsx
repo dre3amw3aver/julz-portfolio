@@ -118,3 +118,27 @@ export default function Contact() {
               className="w-full px-4 py-2.5 rounded-xl bg-white dark:bg-stone-800 border border-stone-300 dark:border-stone-700 text-sm text-stone-900 dark:text-stone-100 focus:outline-none focus:border-stone-700"
             />
           </div>
+
+          {status.text && (
+            <p
+              className={`text-xs ${
+                status.type === "error"
+                  ? "text-rose-600 dark:text-rose-400"
+                  : "text-emerald-700 dark:text-emerald-400"
+              }`}
+            >
+              {status.text}
+            </p>
+          )}
+
+          <button
+            type="submit"
+            className="px-6 py-2.5 rounded-full bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900 text-sm font-medium hover:opacity-90 transition cursor-pointer"
+          >
+            Send Note
+          </button>
+        </form>
+      </div>
+    </section>
+  );
+}
