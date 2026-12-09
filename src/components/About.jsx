@@ -24,3 +24,11 @@ export default function About() {
           <h2 className="font-serif-editorial text-4xl font-semibold text-stone-900 dark:text-stone-100 mb-4">
             A developer with a designer’s eye.
           </h2>
+
+          <p className="text-stone-700 dark:text-stone-300 leading-relaxed text-sm sm:text-base space-y-4">
+            I’m <strong className="font-semibold text-stone-900 dark:text-white">Julianne A. Bandolon</strong>, an Information Technology student passionate about bridging the gap between logic and aesthetics. While I enjoy building structured systems with Python, Java, MySQL, and OutSystems, my favorite part of development is UI/UX design—turning wireframes into responsive, interactive web experiences.
+          </p>
+          <p className="text-stone-700 dark:text-stone-300 leading-relaxed text-sm sm:text-base mt-4">
+            Whether I’m crafting mobile interfaces in Flutter or engineering component-based React applications, I treat every project like a curated scrapbook: intentional, expressive, and built for people.
+          </p>
+        </div>
