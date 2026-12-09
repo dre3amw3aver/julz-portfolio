@@ -90,3 +90,17 @@ export const projectsData = [
     liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/Blog/landpage.html",
     coverImage: "https://placehold.co/600x400/fcf4dd/3d352e?text=Curator+Blog+Site",
   },
+  {
+    id: "profile-page",
+    title: "Personal Profile Page",
+    category: "Web Design",
+    shortDesc:
+      "My foundational web profile introducing my background, technical skills, daily habits, and creative interests.",
+    howItWasDone:
+      "Developed from scratch using clean HTML, custom CSS styling, and interactive Vanilla JavaScript enhancements.",
+    tech: ["HTML5", "CSS3", "JavaScript"],
+    type: "link",
+    liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/Activity2CSS/act2.html",
+    coverImage: "https://placehold.co/600x400/ddedea/3d352e?text=Profile+Page",
+  },
+];
