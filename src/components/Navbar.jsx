@@ -54,3 +54,22 @@ export default function Navbar({ darkMode, setDarkMode }) {
           </button>
         </div>
       </nav>
+
+      {/* Mobile Dropdown */}
+      {menuOpen && (
+        <div className="md:hidden px-6 pb-5 pt-2 flex flex-wrap gap-2 border-t border-stone-200 dark:border-stone-800 bg-[#faf7f2] dark:bg-[#191716]">
+          {navLinks.map(({ label, href }) => (
+            <a
+              key={label}
+              href={href}
+              onClick={() => setMenuOpen(false)}
+              className="px-4 py-1.5 rounded-full border border-stone-400 dark:border-stone-600 text-sm text-stone-800 dark:text-stone-200"
+            >
+              {label}
+            </a>
+          ))}
+        </div>
+      )}
+    </header>
+  );
+}
