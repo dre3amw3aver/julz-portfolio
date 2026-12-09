@@ -38,3 +38,16 @@ export const projectsData = [
     ],
     coverImage: "https://placehold.co/600x400/f5ebe0/3d352e?text=WeSpend+(OutSystems)",
   },
+  {
+    id: "curator-tailwind",
+    title: "Curator (Tailwind & React)",
+    category: "React / UI-UX",
+    shortDesc:
+      "An interactive creative portfolio platform transformed from a Canva UI/UX prototype into a component-based React web app.",
+    howItWasDone:
+      "Engineered with React (Vite) and Tailwind CSS across 7 reusable components and a structured data file. Implemented props destructuring, dynamic .map() rendering, and interactive state controls.",
+    tech: ["React", "Vite", "Tailwind CSS", "UI/UX"],
+    type: "link",
+    liveUrl: "https://dre3amw3aver.github.io/webprog-userdes/",
+    coverImage: "https://placehold.co/600x400/f3e8ee/3d352e?text=Curator+(React+%2B+Tailwind)",
+  },
