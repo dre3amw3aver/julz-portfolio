@@ -43,3 +43,20 @@ export default function About() {
               Filter by discipline to explore my core technologies.
             </p>
           </div>
+
+          {/* Filter Pills */}
+          <div className="flex flex-wrap gap-2">
+            {categories.map((cat) => (
+              <button
+                key={cat}
+                onClick={() => setSelectedCategory(cat)}
+                className={`px-3.5 py-1 rounded-full text-xs border transition cursor-pointer ${
+                  selectedCategory === cat
+                    ? "bg-stone-900 text-white border-stone-900 dark:bg-stone-100 dark:text-stone-900 dark:border-stone-100"
+                    : "border-stone-400/70 dark:border-stone-700 text-stone-700 dark:text-stone-300 hover:bg-stone-200/60 dark:hover:bg-stone-800"
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
