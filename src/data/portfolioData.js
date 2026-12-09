@@ -51,3 +51,16 @@ export const projectsData = [
     liveUrl: "https://dre3amw3aver.github.io/webprog-userdes/",
     coverImage: "https://placehold.co/600x400/f3e8ee/3d352e?text=Curator+(React+%2B+Tailwind)",
   },
+  {
+    id: "curator-bootstrap",
+    title: "Curator (Bootstrap Ver.)",
+    category: "Web Design",
+    shortDesc:
+      "A responsive creative showcase template built with Bootstrap 5, letting users customize skins and organize creative works.",
+    howItWasDone:
+      "Translated my static USERDES Canva prototype into a responsive multi-section layout utilizing 7 core Bootstrap components, custom typography, and grid alignment.",
+    tech: ["HTML5", "Bootstrap 5", "CSS3", "USERDES"],
+    type: "link",
+    liveUrl: "https://dre3amw3aver.github.io/WEBPROG-ACTS/Curator/landpage.html",
+    coverImage: "https://placehold.co/600x400/e8dff5/3d352e?text=Curator+(Bootstrap)",
+  },
