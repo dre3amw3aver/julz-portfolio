@@ -80,3 +80,19 @@ export default function GithubRepos() {
                     ★ {stargazers_count}
                   </span>
                 </div>
+                <p className="text-xs text-stone-600 dark:text-stone-400 line-clamp-2 leading-relaxed">
+                  {description || "Repository built and maintained by Julianne A. Bandolon."}
+                </p>
+              </div>
+
+              <div className="flex items-center justify-between text-[11px] text-stone-500 dark:text-stone-400 pt-2 border-t border-stone-200/70 dark:border-stone-800">
+                <span>{language || "Web / Code"}</span>
+                <span>Open Repo ↗</span>
+              </div>
+            </a>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
