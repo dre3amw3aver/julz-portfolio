@@ -55,3 +55,22 @@ export default function Hero() {
         <p className="text-lg sm:text-xl text-stone-700 dark:text-stone-300 font-normal max-w-2xl leading-relaxed">
           Crafting tactile digital experiences where clean code meets curated design.
         </p>
+
+        <div className="pt-2 flex flex-wrap items-center gap-3">
+          <a
+            href="#projects"
+            className="px-6 py-2.5 rounded-full bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900 text-sm font-medium hover:opacity-90 transition shadow-sm"
+          >
+            Explore My Scrapbook
+          </a>
+          <a
+            href="#contact"
+            className="px-6 py-2.5 rounded-full border border-stone-600 dark:border-stone-500 text-stone-800 dark:text-stone-200 text-sm font-medium hover:bg-[#c8d8e4] hover:border-[#9eb7c9] hover:text-stone-900 dark:hover:bg-stone-800 transition"
+          >
+            Let’s Connect
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
