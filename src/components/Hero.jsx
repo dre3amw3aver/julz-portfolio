@@ -18,9 +18,11 @@ export default function Hero() {
         <div className="absolute -top-2 left-4 sm:left-8 bg-white dark:bg-stone-800 p-2.5 pb-6 shadow-lg border border-stone-200 dark:border-stone-700 rotate-[-10deg] w-44">
           {/* Washi Tape */}
           <div className="w-14 h-4 bg-rose-200/80 dark:bg-rose-900/60 -top-2 left-1/2 -translate-x-1/2 absolute rotate-2" />
-          <div className="h-28 bg-gradient-to-br from-rose-100 via-amber-50 to-stone-200 dark:from-stone-700 dark:to-stone-600 flex items-center justify-center text-xs text-stone-600 dark:text-stone-200 font-medium">
-            UI/UX & Frontend
-          </div>
+          <img
+            src="https://i.pinimg.com/736x/3c/fc/46/3cfc46e8447bd788b46821ab343c3c50.jpg"
+            alt="Curated Interfaces"
+            className="w-full h-28 object-cover rounded-xs"
+          />
           <p className="font-serif-editorial italic text-sm text-stone-700 dark:text-stone-300 mt-2 text-center">
             Curated Interfaces
           </p>
