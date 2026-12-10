@@ -19,24 +19,24 @@ export const projectsData = [
     shortDesc:
       "An expense reimbursement system streamlining receipt uploads, manager approvals, and audit-ready finance tracking.",
     howItWasDone:
-      "Built in OutSystems using role-based workflows for employees, managers, and finance teams. Designed relational entities for expense claims, receipt attachments, and multi-stage approval status tracking.",
+      "Built in OutSystems using role-based workflows for employees, admin, managers, and finance teams. Designed relational entities for expense claims, receipt attachments, and multi-stage approval status tracking.",
     tech: ["OutSystems", "Relational DB", "Workflow Logic"],
     type: "carousel",
     slides: [
       {
-        image: "https://placehold.co/900x500/f5ebe0/3d352e?text=WeSpend+Employee+Dashboard",
-        caption: "Employee Dashboard — Submit expenses and upload digital receipts.",
+        image: "https://i.pinimg.com/736x/d9/fd/fd/d9fdfdd9b9a2e5116769502f41f42903.jpg",
+        caption: "Admin Dashboard.",
       },
       {
-        image: "https://placehold.co/900x500/e3d5ca/3d352e?text=WeSpend+Manager+Approval+Queue",
-        caption: "Manager Review — Validate claims with full compliance visibility.",
+        image: "https://i.pinimg.com/736x/bf/4e/37/bf4e37f189be38dd9183c8d9c42164c0.jpg",
+        caption: "Manager Dashboard.",
       },
       {
-        image: "https://placehold.co/900x500/d5bdaf/3d352e?text=WeSpend+Finance+Audit+Log",
-        caption: "Finance & Audit Trail — Transparent reimbursement status and records.",
+        image: "https://i.pinimg.com/736x/a5/22/73/a522732cf3e368f192737fe76d623aff.jpg",
+        caption: "Finance Dashboard.",
       },
     ],
-    coverImage: "https://placehold.co/600x400/f5ebe0/3d352e?text=WeSpend+(OutSystems)",
+    coverImage: "https://i.pinimg.com/736x/d9/fd/fd/d9fdfdd9b9a2e5116769502f41f42903.jpg",
   },
   {
     id: "curator-tailwind",
